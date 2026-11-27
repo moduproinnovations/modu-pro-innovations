@@ -51,7 +51,7 @@ export default function About() {
             category: 'Industrial Woodworking & Modular Furniture Adhhesives',
             shortDescription:
               'Adhhesi Pro is the Adhhesive brand associated with Modu Pro Innovation Pvt. Ltd. The product range supports furniture, modular-kitchen, door and woodworking applications.',
-            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
+            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.webp',
             tagline: 'Har Joint Mein Pro Strength • D3 & PUR Adhhesives',
           },
           {
@@ -61,7 +61,7 @@ export default function About() {
             category: 'PCD Pre-Milling & Grooving Saw Blades',
             shortDescription:
               'Types of Tools: Brazed Tooling, Replaceable Tooling, CNC Router Bits, Saw Blades, PCD Tools, Multi-Boring Bits.',
-            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutters.png',
+            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutters.webp',
             tagline: 'PCD Diamond Tooling • Saw Blades & Pre-Milling',
           },
           {
@@ -71,7 +71,7 @@ export default function About() {
             category: 'Woodworking Machinery, Spare Parts & Technical Service Support',
             shortDescription:
               'Modu Pro Innovation Pvt. Ltd. supports woodworking operations with panel-processing machinery, related spare parts and service support.',
-            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/panel-processing/cnc-nesting-machine.png',
+            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/panel-processing/cnc-nesting-machine.webp',
             tagline: 'CNC Nesting, Edge Banding & Sizing Lines',
           },
           {
@@ -81,7 +81,7 @@ export default function About() {
             category: 'Edge-Banding Finishes & Modular Furniture Fittings',
             shortDescription:
               'This division brings together PVC edge-banding tapes and selected furniture fittings used in modular furniture and kitchen applications.',
-            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/edge-banding-hardware/pvc-woodgrain-tape.png',
+            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/edge-banding-hardware/pvc-woodgrain-tape.webp',
             tagline: 'PVC Edge Finishes & Architectural Cabinet Fittings',
           },
         ];

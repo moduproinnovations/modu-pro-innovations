@@ -10,7 +10,7 @@ const EMPTY_INDUSTRY = {
   slug: '',
   shortDescription: '',
   description: '',
-  image: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/panel-processing/edge-banding-machine.png',
+  image: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/panel-processing/edge-banding-machine.webp',
   keyApplicationsText: '',
   relatedDivisions: [],
   publicationStatus: 'published',

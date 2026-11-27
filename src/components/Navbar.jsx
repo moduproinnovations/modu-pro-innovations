@@ -23,28 +23,28 @@ const DEFAULT_DIVISION_LINKS = [
     name: 'Adhhesi Pro',
     slug: 'Adhhesi-pro',
     subtitle: 'PVAC, D3/D2, PVC/Acrylic & PUR Adhhesives',
-    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
+    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.webp',
   },
   {
     code: '02',
     name: 'Wood Working & Modular Furniture Tools',
     slug: 'pcd-blades',
     subtitle: 'Panel Processing and Solid Wood Machine',
-    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutters.png',
+    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutters.webp',
   },
   {
     code: '03',
     name: 'Panel Processing Machines Division',
     slug: 'panel-processing',
     subtitle: 'Edge Banders, CNC, Panel Saws & Presses',
-    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/panel-processing/edge-banding-machine.png',
+    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/panel-processing/edge-banding-machine.webp',
   },
   {
     code: '04',
     name: 'PVC Edge-Banding Tapes & Hardware',
     slug: 'edge-banding-hardware',
     subtitle: 'PVC Edge Tapes, Hinges, Channels & KD Fittings',
-    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/edge-banding-hardware/pvc-woodgrain-tape.png',
+    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/edge-banding-hardware/pvc-woodgrain-tape.webp',
   },
 ];
 
@@ -73,7 +73,7 @@ export default function Navbar() {
               : d.name,
           slug: d.slug,
           subtitle: d.subtitle || d.shortDescription,
-          heroImage: d.heroImage || 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/panel-processing/edge-banding-machine.png',
+          heroImage: d.heroImage || 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/panel-processing/edge-banding-machine.webp',
         }))
       : DEFAULT_DIVISION_LINKS;
 
