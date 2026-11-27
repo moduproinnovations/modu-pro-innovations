@@ -58,7 +58,7 @@ export default function AdminLogin() {
 
       <div className="max-w-7xl w-full mx-auto flex items-center justify-between">
         <a
-          href="https://www.moduproinnovations.com"
+          href="https://moduproinnovation.com"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 text-xs font-mono-code uppercase tracking-widest text-[#D9C08B] hover:underline"

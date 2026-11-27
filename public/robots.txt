@@ -4,4 +4,4 @@ Disallow: /admin/
 Disallow: /api/admin/
 Disallow: /api/auth/
 
-Sitemap: https://modupro.in/sitemap.xml
+Sitemap: https://moduproinnovation.com/sitemap.xml
