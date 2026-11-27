@@ -6,7 +6,7 @@ import SeoHead from '../components/SeoHead';
 export default function NotFound() {
   return (
     <>
-      <SeoHead title="Page Not Found (404)" />
+      <SeoHead title="Page Not Found (404)" canonicalPath="/404" noindex />
       <section className="py-24 sm:py-32">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="bg-[#16294D] border border-[#D9C08B]/25 rounded-[1.75rem] p-10 sm:p-14 space-y-6">
