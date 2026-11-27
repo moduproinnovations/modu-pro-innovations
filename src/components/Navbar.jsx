@@ -23,7 +23,7 @@ const DEFAULT_DIVISION_LINKS = [
     name: 'Adhhesi Pro',
     slug: 'Adhhesi-pro',
     subtitle: 'PVAC, D3/D2, PVC/Acrylic & PUR Adhhesives',
-    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-drum.png',
+    heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
   },
   {
     code: '02',

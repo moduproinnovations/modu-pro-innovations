@@ -28,7 +28,7 @@ const DIVISION_BG_BANNERS = {
 
 const DIVISION_RIGHT_PRODUCT_IMAGE = {
   'adhhesi-pro': null, // new Adhhesi bg banner already contains the product drum on the right
-  'pcd-blades': 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutter-single.png',
+  'pcd-blades': 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutters.png',
   'panel-processing': 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/panel-processing/cnc-nesting-machine.png',
   'edge-banding-hardware': 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/edge-banding-hardware/pvc-woodgrain-tape.png',
 };
@@ -38,33 +38,33 @@ const HERO_LOOP_STEP_MS = 3000;
 const DIVISION_HERO_LOOP_PRODUCTS = {
   'Adhhesi-pro': [
     {
-      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-drum.png',
+      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
       alt: 'Adhhesi Pro Lockpro WR 3 D3 Water-Resistant Adhhesive Drum',
     },
     {
-      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-808-drum.png',
+      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-808-drum.png',
       alt: 'Adhhesi Pro Lockpro 808 Woodworking Adhhesive Drum',
     },
     {
-      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/1k-pur-Adhhesive.png',
+      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/1k-pur-adhesive.png',
       alt: 'Adhhesi Pro 1K PUR Moisture-Curing Polyurethane Adhhesive',
     },
     {
-      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-707-drum.png',
+      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-707-drum.png',
       alt: 'Adhhesi Pro Lockpro 707 Industrial Adhhesive Drum',
     },
     {
-      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-bucket.png',
+      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-bucket.png',
       alt: 'Adhhesi Pro Lockpro WR 3 Adhhesive Bucket',
     },
     {
-      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-808-pr-bucket.png',
+      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-808-pr-bucket.png',
       alt: 'Adhhesi Pro Lockpro 808 PR Adhhesive Bucket',
     },
   ],
   'pcd-blades': [
     {
-      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutter-single.png',
+      src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutters.png',
       alt: 'Wood Working PCD Pre-Milling Cutter Single',
     },
     {

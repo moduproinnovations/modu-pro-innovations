@@ -41,7 +41,7 @@ const HERO_LOOP_STEP_MS = 3000; // Switch product image every 3 seconds in an in
 
 const HERO_LOOP_PRODUCTS = [
   {
-    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-drum.png',
+    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
     alt: 'ADHHESI PRO Lockpro WR 3 D3 Water-Resistant Adhhesive Drum',
   },
   {
@@ -61,7 +61,7 @@ const HERO_LOOP_PRODUCTS = [
     alt: 'Dual-Spindle CNC Router & Nesting Machine',
   },
   {
-    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-808-drum.png',
+    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-808-drum.png',
     alt: 'ADHHESI PRO Lockpro 808 Woodworking Adhhesive Drum',
   },
   {
@@ -77,7 +77,7 @@ const HERO_LOOP_PRODUCTS = [
     alt: 'Sliding Table Panel-Saw Machine',
   },
   {
-    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/1k-pur-Adhhesive.png',
+    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/1k-pur-adhesive.png',
     alt: 'ADHHESI PRO 1K PUR Moisture-Curing Polyurethane Adhhesive',
   },
   {
@@ -89,7 +89,7 @@ const HERO_LOOP_PRODUCTS = [
     alt: 'Hydraulic Cold-Press Machine',
   },
   {
-    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-707-drum.png',
+    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-707-drum.png',
     alt: 'ADHHESI PRO Lockpro 707 Industrial Adhhesive Drum',
   },
   {
@@ -97,7 +97,7 @@ const HERO_LOOP_PRODUCTS = [
     alt: 'Heavy-Duty Telescopic Drawer Channels',
   },
   {
-    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutter-single.png',
+    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/pcd-blades/pre-milling-cutters.png',
     alt: 'Diamond PCD Pre-Milling Cutter',
   },
   {
@@ -105,7 +105,7 @@ const HERO_LOOP_PRODUCTS = [
     alt: 'Multi-Boring Woodworking Machine',
   },
   {
-    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-bucket.png',
+    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-bucket.png',
     alt: 'ADHHESI PRO Lockpro WR 3 Adhhesive Bucket',
   },
   {
@@ -113,7 +113,7 @@ const HERO_LOOP_PRODUCTS = [
     alt: 'Modular Cabinet Spring Flap Hinge',
   },
   {
-    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-808-pr-bucket.png',
+    src: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-808-pr-bucket.png',
     alt: 'ADHHESI PRO Lockpro 808 PR Adhhesive Bucket',
   },
 ];
@@ -170,7 +170,7 @@ const SPOTLIGHT_PRODUCTS = [
     division: { slug: 'Adhhesi-pro' },
     images: [
       {
-        url: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-drum.png',
+        url: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
         alt: 'ADHHESI PRO Lockpro WR 3 Drum Packaging',
       },
     ],
@@ -357,8 +357,8 @@ export default function Home() {
         'PVC / Acrylic Adhhesives',
         'PUR Adhhesives',
       ],
-      heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-drum.png',
-      secondaryImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-808-drum.png',
+      heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
+      secondaryImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-808-drum.png',
     },
     'pcd-blades': {
       subtitle: 'Panel Processing and Solid Wood Machine',
@@ -417,7 +417,7 @@ export default function Home() {
             slug: 'Adhhesi-pro',
             shortDescription:
               'Adhhesi Pro is the Adhhesive brand associated with Modu Pro Innovation Pvt. Ltd. The product range supports furniture, modular-kitchen, door and woodworking applications.',
-            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-drum.png',
+            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
           },
           {
             code: '02',
@@ -1125,7 +1125,7 @@ export default function Home() {
             <div className="lg:col-span-5">
               <div className="lux-curve bg-[#0A1428] border border-[#D9C08B]/22 h-64 sm:h-72 p-6 flex items-center justify-center overflow-hidden">
                 <img
-                  src="https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-drum.png"
+                  src="https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png"
                   alt="ADHHESI PRO Adhhesive drum"
                   loading="lazy"
                   className="max-h-52 w-auto object-contain"

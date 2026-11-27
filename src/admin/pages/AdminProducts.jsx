@@ -12,7 +12,7 @@ const EMPTY_PRODUCT = {
   category: '',
   shortDescription: '',
   fullDescription: '',
-  imageUrl: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-drum.png',
+  imageUrl: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
   highlightsText: '',
   applicationsText: '',
   specifications: [],

@@ -51,7 +51,7 @@ export default function About() {
             category: 'Industrial Woodworking & Modular Furniture Adhhesives',
             shortDescription:
               'Adhhesi Pro is the Adhhesive brand associated with Modu Pro Innovation Pvt. Ltd. The product range supports furniture, modular-kitchen, door and woodworking applications.',
-            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/Adhhesi-pro/lockpro-wr3-drum.png',
+            heroImage: 'https://oezygoabjdgrfxdgjosi.supabase.co/storage/v1/object/public/product/adhhesi-pro/lockpro-wr3-drum.png',
             tagline: 'Har Joint Mein Pro Strength • D3 & PUR Adhhesives',
           },
           {
